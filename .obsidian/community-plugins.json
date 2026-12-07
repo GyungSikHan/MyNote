@@ -14,10 +14,16 @@
   "obsidian-tasks-plugin",
   "obsidian-icon-folder",
   "execute-code",
-  "recent-files-obsidian",
-  "file-explorer-note-count",
   "obsidian-outliner",
   "editing-toolbar",
   "git-graph",
-  "termsidian"
+  "termsidian",
+  "finenotes",
+  "pdf-plus",
+  "handwriting",
+  "templater-obsidian",
+  "quickadd",
+  "omnisearch",
+  "obsidian-style-settings",
+  "ink"
 ]
