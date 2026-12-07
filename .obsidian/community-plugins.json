@@ -18,12 +18,12 @@
   "editing-toolbar",
   "git-graph",
   "termsidian",
-  "finenotes",
   "pdf-plus",
   "handwriting",
   "templater-obsidian",
   "quickadd",
   "omnisearch",
   "obsidian-style-settings",
-  "ink"
+  "ink",
+  "finenotes"
 ]
