@@ -6,3 +6,42 @@
 .trash/
 .DS_Store
 Thumbs.db
+
+# ============================
+# OS
+# ============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================
+# Obsidian - 기기별 작업 환경
+# ============================
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/.cache/
+
+# ============================
+# Obsidian - 휴지통
+# ============================
+.trash/
+
+# ============================
+# Make.md - 캐시 및 내부 상태
+# ============================
+.makemd/fileCache.mdc
+.makemd/superstate.mdc
+
+# ============================
+# 플러그인 실행 바이너리
+# ============================
+.obsidian/plugins/termsidian/bin/
+
+# ============================
+# 임시 파일
+# ============================
+*.tmp
+*.log
+*.swp
+*~
